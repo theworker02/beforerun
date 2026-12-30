@@ -14,7 +14,7 @@
   <a href="https://github.com/theworker02/beforerun/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/theworker02/beforerun/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://pkg.go.dev/github.com/theworker02/beforerun"><img alt="Go Reference" src="https://pkg.go.dev/badge/github.com/theworker02/beforerun.svg"></a>
   <a href="https://theworker02.github.io/beforerun/"><img alt="Official Website" src="https://img.shields.io/badge/website-GitHub%20Pages-38bdf8.svg"></a>
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-Proprietary%20(source--available)-blue.svg"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
 </p>
 
 <p align="center">
@@ -216,14 +216,14 @@ See [SECURITY.md](SECURITY.md) for vulnerability reporting.
 
 ## License
 
-**Source-available proprietary** â€” evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See the historical [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md) and [NOTICE](./NOTICE).
 
 
 ---
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 ## Acquisition diligence
 
